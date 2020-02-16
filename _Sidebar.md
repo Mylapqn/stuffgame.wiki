@@ -1,7 +1,7 @@
 Sidebar
-1. Fluttershy [[ewr|Fluttersdhy]]
-2. Pinkie Pie
-3. Applejack
-4. Twilight Sparkle
-5. Rainbow Dash
-6. Rarity
+1. [[Fluttershy|Fluttershy]]
+2. [[Pinkie Pie|Pinkie Pie]]
+3. [[Applejack|Applejack]]
+4. [[Twilight Sparkle|Twilight Sparkle]]
+5. [[Rainbow Dash|Rainbow Dash]]
+6. [[Rarity|Rarity]]
