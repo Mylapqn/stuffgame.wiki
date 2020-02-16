@@ -1,4 +1,6 @@
 Sidebar
+[[Main page|Home]]
+Ponies best to worst:
 1. [[Fluttershy|Fluttershy]]
 2. [[Pinkie Pie|Pinkie Pie]]
 3. [[Applejack|Applejack]]
