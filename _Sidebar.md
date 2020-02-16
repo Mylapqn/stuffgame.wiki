@@ -1,5 +1,5 @@
 Sidebar
-1. Fluttershy [[ewr|Fluttershy]]
+1. Fluttershy [[ewr|Fluttersdhy]]
 2. Pinkie Pie
 3. Applejack
 4. Twilight Sparkle
